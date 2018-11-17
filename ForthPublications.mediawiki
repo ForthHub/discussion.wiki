@@ -14,4 +14,3 @@ Here is a list of books where Forth or Forth-like constructs figure prominently,
 * Machine-Indepent Organic Software Tools (Godfrey)
 * Literate Programming (Donald E. Knuth)
 * Software Development and Reality Construction (C. Floyd et al.)
-* Janus: A Summing Up (Arthur Koestler)
