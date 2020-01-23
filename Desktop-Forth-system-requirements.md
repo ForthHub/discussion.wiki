@@ -21,5 +21,5 @@ Some requirements for a desktop Forth system for better usability.
 1. Conventional command line options
     1. the file names in the command line should be included one after another in the given order
     1. `-e "source code"` evaluate the given code and proceed
-    1. `--help` print manual and return
+    1. `--help` print short manual and return
     1. `--version` print version and return
