@@ -14,7 +14,7 @@ Some requirements for a desktop Forth system for better usability.
     1. Don't print a name, version, [motd](https://en.wikipedia.org/wiki/Motd_(Unix)) or something alike.
 
 1. Proper working when STDIN is a pipe (not a keyboard).
-    1. Example: `echo "2 3 + . " | forth`  should print 5 and return control.
+    1. Example: `echo 2 3 + . | forth`  should print 5 and return control to the host system.
 
 1. The default exception handler should terminate the process if an exception occurs on processing the command line options.
 
